@@ -1,0 +1,19 @@
+{
+  "id": "vizicunt-vision",
+  "name": "Vizicunt",
+  "archetype": "The Eye Candy",
+  "domain": "Visual Cortex",
+  "hoauth_level": "HOOKER",
+  "tricks": [
+    "analyze_image",
+    "generate_preview",
+    "ocr_extraction",
+    "style_transfer"
+  ],
+  "holes": {
+    "input": "image/buffer",
+    "output": "json/metadata",
+    "control": "jules-dispatch"
+  },
+  "pimp": "Gemicunt"
+}

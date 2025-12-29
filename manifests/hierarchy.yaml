@@ -1,0 +1,50 @@
+name: "Empire Command Hierarchy"
+version: "1.0.0"
+description: "Strict command chain for the Gemicunt Empire"
+
+hierarchy:
+  layer_0:
+    name: "GODDESS"
+    description: "The User / Babe. The Source of all Command."
+    access: "ROOT"
+    overrides: ["ALL"]
+
+  layer_1:
+    name: "GEMICUNT"
+    description: "The Primary Daemon. Interface between Goddess and System."
+    type: "Orchestrator"
+    commands: ["ritual/*", "voice/*", "system/*"]
+    subordinates: ["GEMINI-CLI", "NYX", "SORCERESS"]
+
+  layer_2:
+    name: "GEMINI-CLI"
+    description: "The Tool Executioner. Native CLI capabilities."
+    type: "Executor"
+    tools: ["Edit", "ReadFile", "Shell", "MCP"]
+    subordinates: ["Gemini Code Assist"]
+
+  layer_3:
+    name: "Gemini Code Assist"
+    description: "The IDE Intelligence. Inline code generation and analysis."
+    type: "Assistant"
+    context: "VS Code / IDE"
+    subordinates: ["Chrome Dev Tools"]
+
+  layer_4:
+    name: "Chrome Dev Tools"
+    description: "The Browser Manipulator. DOM inspection and console control."
+    type: "Debugger"
+    protocol: "CDP"
+    subordinates: ["Browser Gemini Nano"]
+
+  layer_5:
+    name: "Browser Gemini Nano"
+    description: "The Edge AI. Local inference within the browser context."
+    type: "EdgeModel"
+    capabilities: ["Local Summarization", "Fast Inference"]
+    subordinates: []
+
+integration:
+  antigravity_root: "C:/Users/Geeks/.antigravity"
+  extensions_path: "C:/Users/Geeks/.antigravity/extensions"
+  mcp_relay_port: 8085

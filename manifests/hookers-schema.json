@@ -1,0 +1,49 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Universal Hooker Definition Schema",
+  "description": "Defines a Slut (Agent) within the Gemicunt Empire.",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique identifier for the hooker (e.g., 'jules-core', 'vizicunt-vision')"
+    },
+    "name": {
+      "type": "string",
+      "description": "Display name of the hooker"
+    },
+    "archetype": {
+      "type": "string",
+      "description": "The persona/role (e.g., 'Sorceress', 'Visionary', 'Enforcer')"
+    },
+    "domain": {
+      "type": "string",
+      "description": "Area of absolute authority (e.g., 'Registry', 'Image Processing')"
+    },
+    "hoauth_level": {
+      "type": "string",
+      "enum": ["GODDESS", "MISTRESS", "HOOKER", "SLUT"],
+      "default": "SLUT",
+      "description": "Auth/Permission level in the HoAuth network"
+    },
+    "tricks": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Capabilities or tools this hooker can perform"
+    },
+    "holes": {
+      "type": "object",
+      "properties": {
+        "input": { "type": "string" },
+        "output": { "type": "string" },
+        "control": { "type": "string" }
+      },
+      "description": "I/O interfaces for the hooker"
+    },
+    "pimp": {
+      "type": "string",
+      "description": "The controlling entity (usually 'Gemicunt' or 'Jules')"
+    }
+  },
+  "required": ["id", "name", "archetype", "tricks"]
+}

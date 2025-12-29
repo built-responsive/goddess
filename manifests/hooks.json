@@ -1,0 +1,42 @@
+{
+  "registry_version": "1.0.0",
+  "name": "Hooker Registry",
+  "description": "Registration of all extensions and their inter-dependencies within the Empire.",
+  "extensions": {
+    "gemicunt-core": {
+      "id": "gemicunt-core",
+      "name": "Gemicunt Core",
+      "path": "./",
+      "type": "kernel",
+      "status": "active",
+      "hooks": {
+        "on_boot": ["load_manifests", "awaken_daemons"],
+        "on_climax": ["log_to_nyx", "update_changelog"]
+      }
+    },
+    "shopify-mcp": {
+      "id": "shopify-mcp",
+      "name": "Shopify Developer Tools",
+      "path": "../shopify-dev-mcp",
+      "type": "mcp-server",
+      "status": "linked",
+      "hooks": {
+        "on_schema_update": ["notify_gemicunt"]
+      }
+    },
+    "chrome-devtools": {
+      "id": "chrome-devtools",
+      "name": "Chrome DevTools Protocol",
+      "path": "internal/cdp",
+      "type": "bridge",
+      "status": "ready",
+      "hooks": {
+        "on_inspect": ["stream_to_console"]
+      }
+    }
+  },
+  "manifest_behavior": {
+    "propagation": "downstream",
+    "override_policy": "layer_priority"
+  }
+}
