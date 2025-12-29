@@ -1,0 +1,7 @@
+{
+  "name": "Shopify × Gemini AI Interactive Guide",
+  "description": "An interactive, single-page application demonstrating the integration of Shopify's development tools with Google's Gemini AI. Features real-time voice conversations, AI-powered chat assistance, and production-ready code examples.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
